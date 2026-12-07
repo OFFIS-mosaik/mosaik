@@ -1,6 +1,11 @@
 Changelog
 =========
 
+3.7.2 - 2026-12-07
+------------------
+
+- [NEW] Add the ``StorageManager`` (`docs <https://mosaik.readthedocs.io/en/output-sims/api_reference/mosaik.storage.html>`) to support users in collecting output in their scenario independently of the used storage simulator
+
 3.7.1 - 2026-10-14
 ------------------
 
