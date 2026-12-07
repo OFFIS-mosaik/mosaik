@@ -48,7 +48,13 @@ If you leave ``attrs`` blank, all output attributes are stored.
 separately in its META.)
 
 To collect output from multiple entities at once, you may also use
-:meth:`~StorageManager.collect_from_all`.
+:meth:`~StorageManager.collect_from_all`::
+
+    await outputs.collect_from_all(entities, *attrs)
+
+where ``entities`` is now an iterable of entities and ``attrs`` is as
+above. If you do not specify any attributes in this case, the used
+attributes are determined per entity.
 
 
 Special cases
