@@ -29,7 +29,7 @@ To use this adapter, your scenario must use mosaik's
 :class:`~mosaik.async_scenario.AsyncWorld`.
 
 At to the start of your scenario, create the instance of your output
-simulator and wrap it in :class:`OutputSim` like so::
+simulator and wrap it in :class:`StorageManager` like so::
 
     outputs = StorageManager(await world.start(...))
 
